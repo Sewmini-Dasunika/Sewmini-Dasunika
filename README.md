@@ -27,7 +27,6 @@
 ### 👩‍💻 About Me
 
 - 🎓 Computer Engineering undergraduate at the University of Sri Jayewardenepura.
-- 📊 GPA: 3.28/4.00
 - 🔭 Currently working on [GeoTemporal](https://github.com/Sewmini-Dasunika/GeoTemporal).
 - 🌱 Currently learning **Next.js, Advanced React and Backend Development**.
 - 💬 Ask me about **Java, Python, JavaScript, React, Node.js, Express.js, REST APIs, PostgreSQL, NLP and IoT**.
